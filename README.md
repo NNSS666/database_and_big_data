@@ -2,7 +2,7 @@
 
 ## Introduction
 The following project focuses on the design and implementation of a relational database for the analysis of an anime ratings dataset.  
-Starting from raw CSV files, the project models the domain through a conceptual Entity-Relationship (ER) diagram and provides an interactive Python application that allows users to explore the dataset by executing predefined SQL queries.
+Starting from raw CSV files, the project models the domain through an Entity-Relationship (ER) diagram and provides an interactive Python application that allows users to explore the dataset by executing predefined SQL queries.
 
 The application enables users to dynamically provide input parameters and obtain meaningful insights about anime popularity, genres, user activity, rating distributions, controversial titles, and hidden gems.
 
@@ -19,7 +19,7 @@ The application enables users to dynamically provide input parameters and obtain
 
 ## How to use the application 
 The project includes a Python-based command-line application connected to a MySQL database.  
-For the best experience, we suggest running the application in a fullscreen terminal window to ensure proper visualization of tables and formatted output.
+For the best experience, I suggest running the application in a fullscreen terminal window to ensure proper visualization of tables and formatted output.
 
 Before launching the application, the database must be created and populated using the provided SQL script. This script initializes the database schema, loads the dataset, and prepares all tables required by the application.
 
@@ -51,7 +51,6 @@ The query highlights anime titles with the highest rating variability, measured 
 ### Query 6 – Hidden gems
 The user selects a minimum number of votes and a maximum popularity threshold.  
 The query returns highly rated anime with relatively low popularity, identifying potential hidden gems within the dataset.
-
 
 ---
 
